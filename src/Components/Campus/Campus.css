@@ -1,0 +1,53 @@
+.Campus{
+    margin: 80px auto;
+    width: 90%;
+    text-align: center;
+}
+.gallery{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.gallery img{
+    width: 23%;
+    border-radius: 10px;
+}
+.campus .btn {
+  margin: 30px auto 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gallery {
+  display: flex;
+  justify-content: center;
+}
+
+.ppt-card {
+  text-align: center;
+}
+
+.ppt-card img {
+  width: 280px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.ppt-title {
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* Media query */
+
+@media (max-width: 800px) {
+    .gallery{
+      flex-wrap: wrap;
+    }
+    .gallery img{
+      width: 48%;
+      margin-bottom: 25px;
+    }
+}

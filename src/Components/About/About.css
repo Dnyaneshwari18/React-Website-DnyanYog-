@@ -1,0 +1,45 @@
+.about{
+    margin: 100px auto;
+    width: 90%;
+}
+
+.about-content{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about h3{
+    font-weight: 600;
+    font-size: 28px;
+    color: #212EA0;
+}
+
+.about h2{
+    font-size: 35px;
+    color: #000F38;
+    margin: 10px 0;
+}
+
+.about li{
+    color: #363535;
+    margin-bottom: 15px;
+    line-height: 1.8;
+    font-size: large;
+}
+
+/* Media query */
+
+@media (max-width: 800px) {
+    .about{
+        flex-direction: column;
+    }
+    .about-left{
+        flex-basis: 100%;
+        margin: 20px;
+        order:2;
+    }
+    .about-right{
+        flex-basis: 100%;
+    }
+}
