@@ -28,7 +28,8 @@ const Navbar = () => {
             <li><Link to='hero' smooth={true} offset={-80} duration={500}>Home</Link></li>
             <li><Link to='Courses' smooth={true} offset={-300} duration={500}>Courses</Link></li>
             <li><Link to='Approach' smooth={true} offset={-150} duration={500}>Approach</Link></li>
-            <li><Link to='Presentation' smooth={true} offset={-260} duration={500}>Presentation</Link></li>          
+            <li><Link to='Presentation' smooth={true} offset={-260} duration={500}>Presentation</Link></li> 
+            <li><Link to='Testimonials' smooth={true} offset={-260} duration={500}>Testimonials</Link></li>         
             <li><Link to='Contact' smooth={true} offset={-260} duration={500} className='btn'>Contact us/</Link></li> 
         </ul>
         <img src={menu_icon} alt="" className='menu-icon' onClick={toggleMenu}/>

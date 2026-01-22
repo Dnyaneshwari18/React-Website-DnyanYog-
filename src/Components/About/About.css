@@ -12,12 +12,12 @@
 .about h3{
     font-weight: 600;
     font-size: 28px;
-    color: #212EA0;
+    color: #000F38;
 }
 
 .about h2{
     font-size: 35px;
-    color: #000F38;
+    color: #212EA0;
     margin: 10px 0;
 }
 
@@ -25,7 +25,7 @@
     color: #363535;
     margin-bottom: 15px;
     line-height: 1.8;
-    font-size: large;
+    font-size: 19.3px;
 }
 
 /* Media query */

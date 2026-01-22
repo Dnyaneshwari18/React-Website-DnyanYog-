@@ -8,6 +8,7 @@ import Contact from './Components/Contact/Contact';
 import Footer from './Components/Footer/Footer';
 import WhatsApp from './Components/WhatsApp/WhatsApp';
 import KeyFeatures from './Components/KeyFeatures/KeyFeatures';
+import Testimonials from './Components/Testimonials/Testimonials';
 
 const App = () => {
   return (
@@ -24,6 +25,8 @@ const App = () => {
         <KeyFeatures/>
         <Title subTitle='Gallery' title='Our Presentation' />
         <Campus/>
+        <Title subTitle='TESTIMONIALS' title='What our student says' />
+        <Testimonials/>
         <Title subTitle='Contact Us' title='Get in Touch' />
         <Contact/>
         <Footer/>

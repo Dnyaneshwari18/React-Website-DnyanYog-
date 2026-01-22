@@ -12,6 +12,8 @@ const About = () => {
         </div> */}
         <div className="about-content">
             <h2>OUR APPROACH</h2>
+            <hr/>
+            <br/>
             <h3>Why to Learn from DnyanYog? (From Trainer)</h3>
             <br/>
             <ul>
@@ -21,7 +23,7 @@ const About = () => {
             </ul>
                     
             <h3>Before You Join</h3>
-
+            <br />
             <ul>
               <li>Commitment and hard work required.</li>
 
