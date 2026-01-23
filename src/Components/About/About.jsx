@@ -11,18 +11,18 @@ const About = () => {
             <img src={play_icon} alt="" className='play-icon' />
         </div> */}
         <div className="about-content">
-            <h2>OUR APPROACH</h2>
-            <hr/>
-            <br/>
-            <h3>Why to Learn from DnyanYog? (From Trainer)</h3>
-            <br/>
+            {/* <h2>OUR APPROACH</h2> */}
+            {/* <hr/>
+            <br/> */}
+            {/* <h3>Why to Learn from DnyanYog? (From Trainer)</h3> */}
+            {/* <br/> */}
             <ul>
               <li>At DnyanYog, we teach from strong fundamentals to advanced concepts, with a clear focus on practical, real-world skills.</li>
               <li>Our courses are hands-on and assignment-driven, helping students overcome confusion, forgetfulness, and learning fatigue through structured learning and repetition.</li>
               <li>We provide a disciplined learning environment, continuous technical and moral support, and guidance on how to learn effectively for long-term growth.</li>
             </ul>
                     
-            <h3>Before You Join</h3>
+            <h2>Before You Join</h2>
             <br />
             <ul>
               <li>Commitment and hard work required.</li>

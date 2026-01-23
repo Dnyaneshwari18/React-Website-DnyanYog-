@@ -17,7 +17,7 @@
     position: relative;
 }
 .caption{
-    border-radius: 10px;
+    border-radius: 20px;
     position: absolute;
     top: 0;
     left: 0;
@@ -34,14 +34,17 @@
     padding-top: 70%;
     transition: 0.4s;
 }
+
+.caption p{
+    font-weight: 700;
+    font-size: large;
+}
+
 .caption img{
     width: 60px;
     margin-bottom: 10px;
 }
 
-/* .caption h1{
-    font-size: ;
-} */
 
 .program:hover .caption{
     opacity: 1;

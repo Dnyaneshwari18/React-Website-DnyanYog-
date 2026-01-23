@@ -21,9 +21,10 @@ const App = () => {
       <div className='container'>
         <Title subTitle='OUR PROGRAM' title='What We Offer' />
         <Programs />
+        <Title subTitle='OUR APPROACH' title='Why to Learn from DnyanYog? (From Trainer)'/>
         <About />
         <KeyFeatures/>
-        <Title subTitle='Gallery' title='Our Presentation' />
+        <Title subTitle='Gallery' title='Our Institute' />
         <Campus/>
         <Title subTitle='TESTIMONIALS' title='What our student says' />
         <Testimonials/>
