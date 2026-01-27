@@ -8,7 +8,7 @@
 .features-col h2 {
   font-size: 36px;
   margin-bottom: 30px;
-  color: #212EA0;
+  color: #000F38;
   font-weight: 700;
   position: relative;
 }
@@ -50,6 +50,53 @@
 }
 .features-img img:hover {
   transform: scale(1.03);
+}
+
+
+/* Media query */
+
+@media (max-width: 800px) {
+
+  .key-features {
+    display: grid;
+    grid-template-columns: 1fr;   /* single column */
+    gap: 30px;
+    padding: 40px 20px;
+    margin: 0;
+  }
+
+  /* Heading + first list */
+  .features-col {
+    width: 100%;
+  }
+
+  .features-col h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .features-col h2::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Second list spacing fix */
+  .second-list {
+    margin-top: 20px;
+  }
+
+  /* Image goes BELOW features */
+  .features-img {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .features-img img {
+    width: 100%;
+    max-width: 260px;
+  }
 }
 
 

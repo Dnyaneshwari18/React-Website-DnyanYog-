@@ -10,46 +10,112 @@
     width: 100%;
     border-radius: 20px;
     display: block;
+    transition: scale(1.08);
 }
 
 .program{
     flex-basis: 31%;
     position: relative;
 }
-.caption{
-    border-radius: 20px;
+.caption {
     position: absolute;
-    top: 0;
-    left: 0;
-    bottom: 0;
-    right: 0;
-    background: rgba(0,15,152,0.3);
+    inset: 0;
+    border-radius: 20px;
+    background: rgba(0,0,0,0.65);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: #fff;
+    cursor: pointer;
+
+    opacity: 0;
+    transition: all 0.4s ease;
+    transform: translateY(10px);
+}
+.caption p {
+    margin: 0;
+    font-weight: 700;
+    font-size: 18px;
+}
+.caption img {
+    width: 60px;
+    margin: 0 0 10px 0;
+    display: block;
+}
+
+
+
+.program:hover .caption {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ===== MODAL STYLES ===== */
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: column;
-    color: #fff;
+    z-index: 9999;
+}
+
+.modal-content p {
+    margin-top: 15px;
+    line-height: 1.6;
+    font-size: 16px;
+    max-height: 55vh;           
+    overflow-y: auto;          
+    word-wrap: break-word;     
+}
+
+.modal-content h2 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 30px;
+    width: 100%;
+    max-width: 1000px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 15px;
+    text-align: center;
+    justify-content: center;
+    position:relative;
+    /* display: block; */
+    animation: popup 0.3s ease;
+}
+
+@keyframes popup {
+    from {
+        transform: scale(0.85);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.close-btn {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+    font-size: 28px;
     cursor: pointer;
-    opacity: 0;
-    padding-top: 70%;
-    transition: 0.4s;
-}
-
-.caption p{
-    font-weight: 700;
-    font-size: large;
-}
-
-.caption img{
-    width: 60px;
-    margin-bottom: 10px;
 }
 
 
-.program:hover .caption{
-    opacity: 1;
-    padding-top: 0;
-}
+
 
 /* Media query */
 
@@ -62,3 +128,38 @@
         margin: 20px;
     }
 }
+
+@media (max-width: 768px) {
+
+    .programs {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .program {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    /* Modal adjustments */
+    .modal-content {
+        width: 90%;
+        height: auto;
+        max-height: 85vh;
+        padding: 20px;
+    }
+
+    .modal-content p {
+        max-height: 60vh;
+        font-size: 15px;
+    }
+
+    .modal-content h2 {
+        font-size: 22px;
+    }
+
+    .close-btn {
+        font-size: 24px;
+    }
+}
+
